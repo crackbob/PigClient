@@ -148,7 +148,7 @@
         const z = Math.floor(p.z);
     
         for (let dx = -radius; dx <= radius; dx++) {
-            for (let dy = -radius; dy <= radius; dy++) {
+            for (let dy = radius; dy >= -radius; dy--) {
                 for (let dz = -radius; dz <= radius; dz++) {
                     const bx = x + dx, by = y + dy, bz = z + dz;
     
