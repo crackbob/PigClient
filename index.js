@@ -137,24 +137,28 @@
         getGame().game.player.mode = "creative";
     };
 
-    menu.querySelector(".pc-nuke").onclick = async () => {
+    menu.querySelector(".pc-nuke").onclick = () => {
         const TC = getGame();
         const radius = 5;
         const blockId = 0;
-        const delay = 10;
+        const world = TC.game.world;
         const p = TC.game.player;
+
         const x = Math.floor(p.x);
         const y = Math.floor(p.y) - 1;
         const z = Math.floor(p.z);
-    
+
         for (let dx = -radius; dx <= radius; dx++) {
             for (let dy = radius; dy >= -radius; dy--) {
                 for (let dz = -radius; dz <= radius; dz++) {
-                    const bx = x + dx, by = y + dy, bz = z + dz;
-    
-                    if (TC.game.world.getBlock(bx, by, bz) === blockId) continue;
-    
-                    TC.game.world.setBlock(bx, by, bz, blockId);
+                    const bx = x + dx;
+                    const by = y + dy;
+                    const bz = z + dz;
+
+                    if (world.getBlock(bx, by, bz) === blockId) continue;
+
+                    world.setBlock(bx, by, bz, blockId);
+
                     TC.Multiplayer._int.sendHost({
                         t: "block",
                         x: bx,
@@ -163,8 +167,6 @@
                         id: blockId,
                         meta: 0
                     });
-    
-                    await new Promise(r => setTimeout(r, delay));
                 }
             }
         }
