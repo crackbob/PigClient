@@ -1,2 +1,2 @@
 injecting the client fixes the error
-https://c76ada5c-7ab9-4168-931d-06d7d7492b18.gdn.poki.com/950a0115-164f-43fa-96f3-4eec2129e32a/index.html?country=US&ccpaApplies=0&url_referrer=https%3A%2F%2Fpoki.com%2F&tag=pg-1de3476cfbd7e6f9bff196d317131d580efa88fe&site_id=3&iso_lang=en&poki_url=https%3A%2F%2Fpoki.com%2Fen%2Fg%2Ftidecraft-creativity&hoist=yes&nonPersonalized=n&cloudsavegames=n&familyFriendly=n&device=desktop&categories=6%2C76%2C91%2C1018&domain=poki.com&game_id=c76ada5c-7ab9-4168-931d-06d7d7492b18&game_version_id=950a0115-164f-43fa-96f3-4eec2129e32a&inspector=0&csp=2
+https://c76ada5c-7ab9-4168-931d-06d7d7492b18.gdn.poki.com/950a0115-164f-43fa-96f3-4eec2129e32a/index.html
